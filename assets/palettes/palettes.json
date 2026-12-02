@@ -1,0 +1,54 @@
+{
+  "海纳百川-深色系（每期一色）": {
+    "深海蓝（EP01）": {
+      "deep": "#061A33",
+      "panel": "#0C2C52",
+      "mid": "#1F5FA8",
+      "accent": "#49B2FF",
+      "light": "#DDF0FF"
+    },
+    "水蓝（EP02）": {
+      "deep": "#03222B",
+      "panel": "#083846",
+      "mid": "#137C92",
+      "accent": "#3FD4E6",
+      "light": "#DCF7FB"
+    },
+    "荧光绿": {
+      "deep": "#06200F",
+      "panel": "#0D3A1D",
+      "mid": "#1E7A3C",
+      "accent": "#5EE07F",
+      "light": "#E2FBE8"
+    },
+    "警示红": {
+      "deep": "#2A060C",
+      "panel": "#4A0D17",
+      "mid": "#9E1B2E",
+      "accent": "#FF4D63",
+      "light": "#FFE3E7"
+    },
+    "琥珀橙": {
+      "deep": "#261503",
+      "panel": "#45280A",
+      "mid": "#9A5A12",
+      "accent": "#FFB23D",
+      "light": "#FFF0D9"
+    },
+    "霓虹紫": {
+      "deep": "#170A2E",
+      "panel": "#2B1652",
+      "mid": "#5B36A8",
+      "accent": "#A98BFF",
+      "light": "#EEE7FF"
+    }
+  },
+  "特别场-Claude浅色系": {
+    "ivory 背景": "#FAF9F5",
+    "slate 文字/深色块": "#141413",
+    "clay 强调色": "#D97757",
+    "oat 浅底": "#E3DACC",
+    "介绍块底色": "#F0EEE6",
+    "白色卡片": "#FFFFFF"
+  }
+}

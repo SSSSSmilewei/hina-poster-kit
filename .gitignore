@@ -1,0 +1,6 @@
+out/
+episodes/*/
+!episodes/.gitkeep
+node_modules/
+*.part.mp4
+__pycache__/
