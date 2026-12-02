@@ -1,0 +1,41 @@
+本仓库内容分三类授权 / This repository uses three licenses.
+
+一、代码、模板与文档：MIT License
+范围：tools/、templates/、docs/、SKILL.md、README.md，以及 assets/components/、assets/palettes/ 中由本项目绘制的 SVG 与配色。
+
+MIT License
+
+Copyright (c) 2026 智慧网络算法协会 HINA（湖南涉外经济学院 信息与机电工程学院）and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+二、字体：沿用各自原始许可证
+- assets/fonts/NotoSansSC.ttf、NotoSerifSC.ttf、Unbounded.ttf、JetBrainsMono.ttf：
+  SIL Open Font License 1.1，许可证全文见同目录 OFL-*.txt。
+- assets/fonts/Zpix.ttf：遵循 Zpix 作者的授权条款，对外商用前请自行确认。
+- 得意黑 Smiley Sans（如加入）：SIL Open Font License 1.1。
+
+
+三、标志、二维码与活动资料：保留所有权利，不在开源授权范围内
+范围：assets/logos/、assets/qrcodes/、examples/ 中的成品图与素材、reference/。
+- 湖南涉外经济学院校徽、智慧网络算法协会会标、数字技能先锋工坊标志归各自单位所有；
+- 二维码、活动方案与成品海报仅供智慧网络算法协会及其合作单位的活动宣传使用；
+- 未经许可，不得用于其他组织的宣传或商业用途。
+- reference/ 中的风格参考图版权归原作者，仅作学习参考。

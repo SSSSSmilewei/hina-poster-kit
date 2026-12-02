@@ -48,7 +48,9 @@ tools/make_video.sh episodes/ep05/poster-v.html out/竖屏.mp4 --length 30 --moo
 ## 待补
 - **得意黑**（Smiley Sans，OFL）：从 https://github.com/atelier-anchor/smiley-sans/releases 下载 `SmileySans-Oblique.ttf` 放进 `assets/fonts/`，模板自动启用。
 
-## 版权
-- 字体：思源黑体 / 思源宋体 / Unbounded / JetBrains Mono 为 SIL OFL 1.1，许可证在 `assets/fonts/`。Zpix 对外商用前请查其授权。
-- BGM：`tools/bgm.py` 现场合成，原创。外部音乐请使用有授权的曲目。
-- 校徽、会标、二维码归各自单位所有，仅用于协会活动宣传。
+## 授权
+详见 [LICENSE](LICENSE)：
+- **代码、模板、文档**：MIT，随便用、随便改，保留版权声明即可。
+- **字体**：沿用各自许可证（思源黑体 / 宋体、Unbounded、JetBrains Mono 为 SIL OFL 1.1；Zpix 对外商用前请查其授权）。
+- **校徽、会标、二维码、成品海报**：不开源，归各自单位所有，仅用于协会活动宣传。
+- **BGM**：`tools/bgm.py` 现场合成，原创；外部音乐请使用有授权的曲目。
